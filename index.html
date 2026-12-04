@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Expediente literario interactivo sobre Mi madrina, de Carlos Luis Fallas.">
+  <meta name="theme-color" content="#102522">
+  <title>Mi madrina | Expediente literario</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#inicio">Mi madrina</a>
+      <nav aria-label="Secciones del expediente">
+        <a href="#historia">Historia</a>
+        <a href="#ficha">Ficha</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#reconstruccion">Reconstrucción</a>
+        <a href="#pistas">Pistas</a>
+        <a href="#veredicto">Veredicto</a>
+        <a href="#reto">Reto</a>
+        <a href="#defensa">Defensa</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Expediente literario</p>
+          <h1 id="title">Mi madrina</h1>
+          <p class="hero-author">Carlos Luis Fallas</p>
+          <p class="hero-setting">Alajuela, principios del siglo XX</p>
+          <p class="hero-question">¿Por qué buscan la ayuda de ña Chon y luego desconfían de ella?</p>
+          <a class="button button-primary" href="#historia">Recorrer la historia</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia" class="section story-section" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="story-intro">
+          <h2 id="story-title">¿De qué trata <em>Mi madrina</em>?</h2>
+          <p>Juan Ramón es un niño huérfano que vive en las afueras de Alajuela con su madrina, doña Encarnación, a quien todos llaman ña Chon. Cuando escasea la comida, él se escapa con su perro Canelo a buscar fruta. Ella consigue lo que puede rezando y preparando remedios.</p>
+          <p>Con el tiempo, sus encargos traen dinero y también rumores. Mientras Juan Ramón descubre en la escuela la posibilidad de estudiar medicina, su madrina tiene que enfrentar la desconfianza de parte del vecindario. Ya adulto, él cuenta cómo vivieron esos años.</p>
+        </div>
+        <div class="story-carousel" id="story-carousel" role="group" aria-label="Escenas ilustradas de la novela">
+          <div id="story-scenes">
+            <article class="story-scene" aria-labelledby="scene-fruta">
+              <img src="assets/escena-fruta.webp" alt="Un niño recoge una fruta de un árbol mientras su perro espera junto a él." width="1200" height="800" loading="lazy" decoding="async">
+              <div class="scene-copy">
+                <h3 id="scene-fruta">Una escapada con Canelo</h3>
+                <p>Cuando ña Chon se queda dormida, Juan Ramón sale con su perro y recoge fruta en los terrenos vecinos. La travesura permite entender cómo se las ingenia para comer cuando en casa falta lo necesario.</p>
+              </div>
+            </article>
+            <article class="story-scene" aria-labelledby="scene-puerta">
+              <img src="assets/escena-puerta.webp" alt="Una mujer recibe monedas de un visitante en una casa de madera." width="1200" height="800" loading="lazy" decoding="async">
+              <div class="scene-copy">
+                <h3 id="scene-puerta">Visitas a puerta cerrada</h3>
+                <p>Empiezan a llegar personas a pedir remedios y talismanes. Juan Ramón mira por una rendija y ve cómo le pagan a su madrina. Las visitas mejoran la economía de la casa y despiertan preguntas sobre lo que hace ña Chon.</p>
+              </div>
+            </article>
+            <article class="story-scene" aria-labelledby="scene-escuela">
+              <img src="assets/escena-escuela.webp" alt="Un niño escribe en una pizarra pequeña en un aula, acompañado por su maestro." width="1200" height="800" loading="lazy" decoding="async">
+              <div class="scene-copy">
+                <h3 id="scene-escuela">La oportunidad de estudiar</h3>
+                <p>Ña Chon matricula a Juan Ramón en la escuela de varones. Don Rafael, el director, lo anima a seguir estudiando. El niño aprende a leer y a escribir, y con el tiempo empieza a imaginarse como médico.</p>
+              </div>
+            </article>
+          </div>
+          <div class="scene-controls" hidden>
+            <div class="scene-picker" role="group" aria-label="Elegir una escena">
+              <button type="button" aria-controls="story-scenes" aria-pressed="true">Canelo</button>
+              <button type="button" aria-controls="story-scenes" aria-pressed="false">Las visitas</button>
+              <button type="button" aria-controls="story-scenes" aria-pressed="false">La escuela</button>
+            </div>
+            <div class="scene-pagination" role="group" aria-label="Recorrer las escenas">
+              <button type="button" class="scene-prev" aria-controls="story-scenes">Anterior</button>
+              <span class="scene-count" aria-hidden="true"></span>
+              <button type="button" class="scene-next" aria-controls="story-scenes">Siguiente</button>
+            </div>
+            <p class="visually-hidden" role="status"></p>
+          </div>
+        </div>
+        <div class="story-footer">
+          <p>Recreaciones visuales basadas en la novela.</p>
+          <a class="text-link" href="#desenlace">Ir al desenlace</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ficha" class="section wrap">
+      <div class="section-heading">
+        <p class="eyebrow">La obra y su época</p>
+        <h2>Ficha de la novela</h2>
+      </div>
+      <div class="identity-grid">
+        <dl class="fact-sheet">
+          <div><dt>Autor</dt><dd>Carlos Luis Fallas Sibaja (1909–1966)</dd></div>
+          <div><dt>Género</dt><dd>Novela corta</dd></div>
+          <div><dt>Escritura y publicación</dt><dd>Fechada en Alajuela el 5 de abril de 1950. Publicada en Costa Rica en 1954.</dd></div>
+          <div><dt>Época del relato</dt><dd>Alajuela, principios del siglo XX.</dd></div>
+        </dl>
+        <div class="editorial-copy">
+          <h3>El autor y su contexto</h3>
+          <p>Fallas creció en Alajuela, trabajó en las bananeras de Limón y participó en el movimiento obrero. Se le vincula con la generación del 40, marcada por los debates sobre las reformas sociales y por la crisis política que desembocó en la guerra civil de 1948. La novela recupera una infancia de comienzos del siglo desde una Costa Rica que ya atravesaba esos cambios.</p>
+          <h3>Publicación y acogida</h3>
+          <p>La novela dio título al volumen costarricense de 1954. Fallas recuerda en su autobiografía que el libro se tradujo y editó en Polonia. La obra se leyó durante años como relato juvenil o realista-costumbrista. Estudios posteriores han examinado la crítica social y el efecto de presentarla como si Juan Ramón hubiera escrito su propia historia.</p>
+          <a class="text-link" href="#fuentes">Consultar las fuentes</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="personajes" class="section section-band">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Mapa de personajes</h2>
+          <p>Selecciona un círculo para leer qué mueve a cada personaje y cómo cambia su relación con los demás.</p>
+        </div>
+        <div class="character-map" id="character-map" aria-label="Personajes y relaciones"></div>
+        <noscript><p>Activa JavaScript para abrir las fichas del mapa y preparar tu respuesta al reto. El resto del expediente se puede leer aquí mismo.</p></noscript>
+      </div>
+    </section>
+    <dialog id="character-dialog" aria-labelledby="character-name">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="character-role"></p>
+          <h2 id="character-name"></h2>
+        </div>
+        <form method="dialog"><button class="icon-button" autofocus aria-label="Cerrar ficha">×</button></form>
+      </div>
+      <dl class="character-fields">
+        <div><dt>Qué busca</dt><dd id="character-goal"></dd></div>
+        <div><dt>Obstáculo y conflicto</dt><dd id="character-conflict"></dd></div>
+        <div><dt>Relaciones</dt><dd id="character-ties"></dd></div>
+        <div><dt>Evolución</dt><dd id="character-change"></dd></div>
+      </dl>
+      <p class="reference" id="character-pages"></p>
+    </dialog>
+
+    <section id="reconstruccion" class="section wrap">
+      <div class="section-heading">
+        <h2>Reconstrucción del caso</h2>
+        <p>Juan Ramón adulto recuerda su infancia. El relato avanza en episodios, con saltos que aceleran el paso de los años.</p>
+      </div>
+      <div class="narrative-notes">
+        <div><h3>Narrador</h3><p>Juan Ramón es protagonista y narrador en primera persona. La dedicatoria firmada «J.R.A.» lo presenta como médico al recordar su infancia. La voz adulta comenta lo que el niño veía, temía o apenas alcanzaba a entender.</p></div>
+        <div><h3>Tiempo y espacio</h3><p>Los grados escolares marcan el paso del tiempo. La casucha junto a la Calle de los Tanques, el barrio de El Llano y la escuela de varones muestran espacios con diferentes posibilidades de contacto y aprendizaje.</p></div>
+      </div>
+      <ol class="timeline">
+        <li><h3>La infancia en la casucha</h3><p>Las escapadas con Canelo para buscar fruta convierten el hambre en algo que el lector ve en acción. El juego y la necesidad conviven en la misma escena.</p></li>
+        <li><h3>Las visitas a puerta cerrada</h3><p>Juan Ramón espía a los clientes de ña Chon. El dinero cambia la economía de la casa y la puerta cerrada limita lo que el muchacho puede llegar a saber.</p></li>
+        <li><h3>La escuela abre otra posibilidad</h3><p>En la escuela de varones, don Rafael toma en serio la capacidad de Juan Ramón. Con los años, lo alienta a continuar sus estudios y se ofrece a gestionar una beca.</p></li>
+      </ol>
+      <details class="spoilers" id="desenlace">
+        <summary>Leer el desenlace</summary>
+        <p>La muerte de Canelo, el entierro apresurado de Crisanto y la acusación de Fidelina precipitan las últimas escenas. Cuando muere ña Chon, el dinero y la casa que dejó, junto con la ayuda de don Rafael y doña Mercedes, sostienen los estudios de Juan Ramón. El cierre vuelve a la pérdida afectiva con la que el narrador recuerda esa posibilidad.</p>
+      </details>
+    </section>
+
+    <section id="pistas" class="section section-band">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Pistas ocultas</h2>
+          <p>Abre las fichas para ver cómo un objeto, una escena o una elección del narrador sostienen una interpretación.</p>
+        </div>
+        <div class="evidence-grid">
+          <details class="evidence">
+            <summary><span><strong>El rosario</strong><small>Símbolo y repetición</small></span></summary>
+            <div class="evidence-body"><p><b>Escena.</b> Ña Chon reza mientras falta comida. Cuando Fidelina la acusa, vuelve a apretar el rosario.</p><p><b>Lectura.</b> La repetición cambia el sentido del gesto. Al comienzo acompaña la espera del alimento. Al final, las manos temblorosas transmiten la angustia de una mujer a la que una vecina acusa en público.</p></div>
+          </details>
+          <details class="evidence">
+            <summary><span><strong>La puerta cerrada</strong><small>Punto de vista y secreto</small></span></summary>
+            <div class="evidence-body"><p><b>Escena.</b> Desde fuera, Juan Ramón ve a su madrina recibir dinero con una mano mientras se santigua con la otra.</p><p><b>Lectura.</b> La rendija fija el límite de lo que el lector puede ver. El gesto reúne dinero y religión en una sola imagen, mientras el narrador infantil dispone apenas de fragmentos para interpretar la escena.</p></div>
+          </details>
+          <details class="evidence">
+            <summary><span><strong>Los cuadernos</strong><small>Educación y desigualdad</small></span></summary>
+            <div class="evidence-body"><p><b>Escena.</b> Al revisar los cuadernos de Juan Ramón, ña Chon recuerda que ella solo pudo ir dos años a la escuela.</p><p><b>Lectura.</b> El diálogo relaciona los estudios del niño con una oportunidad que fue limitada para su madrina. Su insistencia adquiere el peso de una experiencia propia.</p></div>
+          </details>
+          <details class="evidence">
+            <summary><span><strong>La voz del barrio</strong><small>Diálogo, rumor y crítica social</small></span></summary>
+            <div class="evidence-body"><p><b>Escena.</b> En los diálogos se oyen el voseo y formas populares como «andá» y «usté». Hacia el final, Fidelina reconoce que envenenó a Canelo y acusa a ña Chon de haber causado la muerte de Crisanto con un maleficio.</p><p><b>Lectura.</b> El diálogo permite oír a Fidelina sin que el narrador convierta su acusación en un hecho. Su forma de hablar caracteriza al personaje y la escena muestra cómo una explicación sin pruebas puede hacerse pública.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="veredicto" class="verdict">
+      <div class="wrap section verdict-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Interpretación crítica</p>
+          <h2>Veredicto</h2>
+        </div>
+        <div>
+          <p class="verdict-thesis">La educación de Juan Ramón se sostiene en el trabajo de una mujer a quien el barrio puede convertir en sospechosa.</p>
+          <p>La puerta cerrada y la acusación pública encuadran esa tensión. Primero vemos los pagos por una rendija, desde la curiosidad de un niño que todavía intenta entender el trabajo de su madrina. Más tarde oímos a Fidelina hablar con certeza sobre un supuesto maleficio. Entre ambas escenas, el diálogo de los cuadernos revela el propósito de los esfuerzos de ña Chon. Quiere que Juan Ramón pueda estudiar más de lo que ella pudo.</p>
+          <p>El final reúne esa ayuda material con una pérdida que el niño sigue sintiendo. La vigencia del conflicto se aprecia cuando pensamos en estudiantes cuya permanencia en la escuela depende del esfuerzo cotidiano de personas a las que su comunidad concede poco reconocimiento.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reto" class="section wrap">
+      <div class="section-heading">
+        <p class="eyebrow">Galería del curso</p>
+        <h2>Reto de interpretación</h2>
+        <p>Si fueras vecino de El Llano al oír la acusación de Fidelina, ¿qué podrías afirmar con respaldo del relato y qué quedaría como sospecha? Defiende tu postura con dos escenas y explica cómo influye la perspectiva de Juan Ramón.</p>
+      </div>
+      <div class="challenge">
+        <details class="challenge-help">
+          <summary>Consultar las escenas del reto</summary>
+          <ul>
+            <li>En la plaza, Juan Ramón escucha lo que vieron los muchachos y recuerda una amenaza previa.</li>
+            <li>Durante el entierro de Crisanto, Fidelina habla del perro y acusa a ña Chon.</li>
+          </ul>
+        </details>
+        <label for="challenge-answer">Borrador de tu respuesta</label>
+        <textarea id="challenge-answer" rows="5" placeholder="Expón tu postura y explica qué aporta cada escena."></textarea>
+        <div class="challenge-actions">
+          <button id="copy-answer" class="button button-primary" type="button" disabled>Copiar respuesta</button>
+          <a id="gallery-link" class="button button-outline" hidden>Ir a la galería del curso</a>
+        </div>
+        <p id="challenge-status" class="challenge-status" role="status"></p>
+        <p class="muted" id="gallery-note">Comparte tu respuesta y comenta las interpretaciones de tus compañeros en la galería virtual del curso.</p>
+      </div>
+    </section>
+
+    <section id="defensa" class="section section-band">
+      <div class="wrap defense-grid">
+        <div class="section-heading">
+          <h2>Universidad Técnica Nacional</h2>
+          <p>FH-203 Literatura Costarricense e Identidad Nacional</p>
+          <p><strong>Profesor: </strong>Rodolfo Gonzalez Ulloa</p>
+          <p><strong>Estudiante: </strong></p>
+          <ul>
+            <li>Jair Alejandro Arias Vargas</li>
+            <li>Marlen Abigail Escobar Castro</li>
+            <li>Ricardo Hernandez Salas</li>
+            <li>Andrea Paola Murillo Vargas</li>
+            <li>David Jesus Oporta Piedra</li>
+            <li>Maria Celeste Rivera Alvarado</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="fuentes" class="section wrap sources">
+    <h2>Fuentes</h2>
+    <p>Fallas, Carlos Luis. <cite>Mi madrina</cite>. Edición digital de Editorial Costa Rica.</p>
+    <ul>
+      <li><a href="https://www.editorialcostarica.com/catalogo/1339">Editorial Costa Rica. (2023). Mi madrina - Carlos Luis Fallas (CALUFA). https://www.editorialcostarica.com/catalogo/1339</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
