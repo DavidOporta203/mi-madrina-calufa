@@ -91,6 +91,11 @@ nav a:hover, nav a:focus-visible { color: var(--text); text-decoration: underlin
 dt { color: var(--accent); font-size: .88rem; font-weight: 700; }
 dd { margin: .15rem 0 0; }
 .editorial-copy h3:not(:first-child) { margin-top: 1.6rem; }
+.calufa-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+.calufa-profile { display: grid; gap: 1rem; }
+.calufa-portrait-frame { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: .4rem; background: var(--panel); box-shadow: 0 1rem 2rem #0003; }
+.calufa-portrait { display: block; width: 100%; height: clamp(22rem, 34vw, 30rem); object-fit: cover; object-position: center 25%; filter: grayscale(1); }
+.calufa-portrait-frame figcaption { padding: .75rem 1rem; color: var(--muted); font-size: .9rem; }
 
 .character-map {
   position: relative;
